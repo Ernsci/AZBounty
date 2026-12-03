@@ -46,12 +46,12 @@ collect the reward.
 
 ## Benefits
 
-- A player-economy layer for SMP servers: bounties create tension, play, and competition.
-- Deterministic, transparent rules — anti-farm protections keep farming from being a Profession.
-- Free, open source, zero gate.
+- Adds player-driven bounties to SMP servers.
+- Anti-farm rules (cooldowns, limits, expiry, money cap) keep bounty farming in check.
+- Free and open source.
 
 ## Notes
 
 - Kill verification: a bounty is claimable when the victim died with a player killer
   (Paper 26.3 death model: `DamageSource.getDirectEntity()`); self-kills never count.
-- Kill of bounty = payout; BountyStore persists bounties in `data/bounties.yml`.
+- Killing a bounty target pays out the reward; bounties are saved in `data/bounties.yml`.

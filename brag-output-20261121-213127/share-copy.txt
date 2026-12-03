@@ -1,1 +1,0 @@
-Made AZBounty. It's bounties on players — put with money (Vault), hearts, or custom items, then kill and collect. Plus anti-farm protections: cooldowns, self-bounty ban, expiry.

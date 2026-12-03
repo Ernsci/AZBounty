@@ -9,3 +9,9 @@ classes/
 local.properties
 
 graphify-out/
+
+# Internal / non-public dev artifacts
+tasks/
+tools/
+brag-output*/
+INTRODUCTION.md

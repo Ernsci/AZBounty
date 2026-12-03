@@ -1,0 +1,23 @@
+name: AZBounty
+version: '${version}'
+main: me.eren.azbounty.AZBountyPlugin
+api-version: '26.3'
+folia-supported: true
+description: "Player bounties: place rewards (hearts, diamonds, money via Vault, custom items) on players — kill the target and collect. Includes a configurable GUI menu."
+author: ItsAzStudio
+permissions:
+  azbounty.place:
+    description: Place a bounty on a player.
+    default: op
+  azbounty.collect:
+    description: Collect active bounties (open the collect GUI).
+    default: true
+  azbounty.leaderboard:
+    description: Print the leaderboard.
+    default: true
+  azbounty.status:
+    description: Print the player's own bounty status.
+    default: true
+  azbounty.support:
+    description: Print the support Discord invite.
+    default: true

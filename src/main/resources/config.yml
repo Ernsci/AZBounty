@@ -1,0 +1,19 @@
+discord:
+  webhook-url: ""
+  min-interval-minutes: 30
+  timeout-seconds: 10
+menu:
+  enabled: true
+  buttons: [put, collect, leaderboard, status]
+place:
+  default-type: diamonds
+  default-amount: 5
+  cooldown-minutes: 15
+  max-active-per-player: 5
+  expires-after-hours: 24
+claim:
+  cooldown-minutes: 10
+lifesteal:
+  plugin-names: [LifestealCore]
+economy:
+  max-amount: 0

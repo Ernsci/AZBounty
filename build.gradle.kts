@@ -56,4 +56,6 @@ tasks.test {
     useJUnitPlatform()
 }
 
+apply(from = "/home/eren/Desktop/work/personal/AzObfuscator/gradle/azobfuscator.gradle.kts")
+
 
